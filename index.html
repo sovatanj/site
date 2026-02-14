@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Гармония Точек — Массаж и Оздоровление</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #FFFDF0;
+            font-family: "Times New Roman", serif;
+            color: #333;
+            background-image: url('tree.png');
+            background-repeat: no-repeat;
+            background-position: right bottom;
+            background-size: 35%;
+            background-attachment: fixed;
+        }
+
+        body::before {
+            content: "健康氣和";
+            position: fixed;
+            left: 20px;
+            top: 15%;
+            font-size: 80px;
+            color: rgba(139, 0, 0, 0.05);
+            writing-mode: vertical-rl;
+            z-index: 1;
+        }
+
+        header {
+            background: url('ch.jpg') center top / cover no-repeat;
+            color: #D4AF37;
+            text-align: center;
+            padding: 80px 20px;
+            border-bottom: 5px solid #600000;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 42px;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            text-shadow: none;
+        }
+
+        header p {
+            margin-top: 10px;
+            text-shadow: none;
+        }
+
+        .wrapper {
+            max-width: 800px;
+            margin: 40px auto;
+            padding: 0 20px;
+            position: relative;
+            z-index: 2;
+        }
+
+        .motto {
+            border: 1px solid #D4AF37;
+            padding: 20px;
+            text-align: center;
+            font-style: italic;
+            font-size: 22px;
+            color: #8B0000;
+            background-color: rgba(255, 255, 255, 0.5);
+            margin-bottom: 40px;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.9);
+            padding: 30px;
+            margin-bottom: 30px;
+            border-left: 10px solid #8B0000;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+
+        .card h2 {
+            color: #8B0000;
+            margin-top: 0;
+            font-size: 28px;
+            display: flex;
+            align-items: center;
+        }
+
+        .card h2::before {
+            content: "☯";
+            margin-right: 15px;
+        }
+
+        .footer {
+            background: url('ch.jpg') center bottom / cover no-repeat;
+            text-align: center;
+            padding: 60px 20px;
+            color: #D4AF37;
+            margin-top: 60px;
+            border-top: 5px solid #600000;
+        }
+
+        .phone {
+            font-size: 38px;
+            color: #fff !important;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 30px;
+            font-weight: bold;
+            text-shadow: 2px 2px 8px #000;
+        }
+
+        .social-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            color: white;
+            font-size: 18px;
+            display: inline-block;
+        }
+
+        /* Перекрашенные кнопки в нежно-красный */
+        .tg { background-color: #F08080; }
+        .vk { background-color: #F08080; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ГАРМОНИЯ ТОЧЕК</h1>
+        <p>Массаж • Питание • Долголетие</p>
+    </header>
+
+    <div class="wrapper">
+        <div class="motto">«Здоровье — это тишина внутри тела»</div>
+
+        <div class="card">
+            <h2>Точечный массаж</h2>
+            <p>Это искусство глубокого воздействия на энергетические меридианы тела. Мастер находит точки, в которых накопилось напряжение и стресс, и мягко освобождает их.</p>
+        </div>
+
+        <div class="card">
+            <h2>Индивидуальное питание</h2>
+            <p>Подбор рациона на основе вашей конституции. Мы учим выбирать продукты, которые дают энергию, а не тяжесть.</p>
+        </div>
+
+        <div class="card">
+            <h2>Упражнения для дома</h2>
+            <p>Мягкие восточные практики на 10-15 минут в день. Помогают закрепить результат массажа и делают тело послушным.</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <h3 style="margin-bottom: 10px; color: #fff;">ЗАПИСАТЬСЯ НА ПРИЕМ:</h3>
+        <a href="tel:+79048841912" class="phone">+7 (904) 884-19-12</a>
+        <div class="social-links">
+            <a href="https://t.me/Tanasvvv444" target="_blank" class="btn tg">Telegram</a>
+            <a href="https://vk.com/sovatanj" target="_blank" class="btn vk">ВКонтакте</a>
+        </div>
+    </div>
+
+</body>
+</html>
